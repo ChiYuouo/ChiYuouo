@@ -6,11 +6,11 @@
 
 &nbsp;**Latest Blog Posts**
 <!-- BLOG-POST-LIST:START -->
-- [抖音 douyin-open-cli：让 AI Agent 接管短视频运营](https://imchiyu.win/posts/dy-cli/)
+- [NetCut](https://imchiyu.win/posts/2026/netcut/)
+- [抖音 douyin-open-cli：让 AI Agent 接管短视频运营](https://imchiyu.win/posts/2026/dy-cli/)
 - [CreatorPilot](https://imchiyu.win/posts/2026/creatorpilot/)
 - [学习 AI Agent 开发](https://imchiyu.win/posts/2026/ai-agent-learning-note/)
 - [新华三 NX30 Pro 免拆机刷 ImmortalWrt 保姆级教程](https://imchiyu.win/posts/2026/nx30pro/)
-- [博客上线啦](https://imchiyu.win/posts/2026/first-blog/)
 <!-- BLOG-POST-LIST:END -->
 
 ## Hi there 👋
